@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sector Gobierno | Reforestamos México</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        .page-banner{min-height:50vh;position:relative;display:flex;align-items:flex-end;background:#1B3A2D;overflow:hidden}
+        .pbg{position:absolute;inset:0;background-size:cover;background-position:center}
+        .pbg::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(15,36,24,.92) 0%,rgba(15,36,24,.4) 100%)}
+        .pb-cnt{position:relative;z-index:1;padding:8rem 0 4rem}
+        .breadcrumb{display:flex;gap:.5rem;align-items:center;margin-bottom:1.25rem;font-size:.72rem;color:rgba(255,255,255,.4);letter-spacing:.08em;text-transform:uppercase}
+        .breadcrumb a{color:rgba(255,255,255,.4);transition:color .3s}
+        .breadcrumb a:hover{color:rgba(255,255,255,.8)}
+        .page-banner h1{font-family:var(--font-serif);font-size:clamp(2.8rem,6vw,4.5rem);font-weight:600;color:#fff;line-height:1.1;letter-spacing:-.02em;max-width:700px}
+        .pb-desc{font-size:1rem;color:rgba(255,255,255,.65);max-width:520px;line-height:1.75;margin-top:1.25rem}
+        .two-col{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+        .three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+        .c-card{border:1px solid var(--gris-claro);padding:2rem;transition:.3s}
+        .c-card:hover{border-color:var(--verde-claro);transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}
+        .c-card h3{font-family:var(--font-serif);font-size:1.1rem;font-weight:600;color:var(--negro);margin-bottom:.5rem}
+        .c-card p{font-size:.875rem;color:var(--gris);line-height:1.7}
+        .logro-row{display:flex;gap:2rem;padding:1.75rem 0;border-bottom:1px solid var(--gris-claro);align-items:flex-start}
+        .logro-year{font-family:var(--font-serif);font-size:1.6rem;font-weight:700;color:var(--verde-medio);line-height:1;min-width:70px}
+        .logro-info h4{font-family:var(--font-serif);font-size:1rem;font-weight:600;color:var(--negro);margin-bottom:.3rem}
+        .logro-info p{font-size:.875rem;color:var(--gris);line-height:1.65}
+        .card-icon{width:48px;height:48px;border:1px solid var(--gris-claro);display:flex;align-items:center;justify-content:center;color:var(--verde-medio);margin-bottom:1.25rem}
+        @media(max-width:1024px){.two-col{grid-template-columns:1fr;gap:2.5rem}.three-col{grid-template-columns:1fr 1fr}}
+        @media(max-width:600px){.three-col{grid-template-columns:1fr}.logro-row{flex-direction:column;gap:1rem}}
+    </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <div class="nav-inner">
+            <a class="nav-logo" href="index.html">
+                <img src="../img/Logo-Iconos/LOGO REFORESTAMOS FONDO TRANSPARENTE.png" alt="Reforestamos México">
+            </a>
+            <ul class="nav-links">
+                <li><a href="sobre-nosotros.html">Nosotros</a></li>
+                <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+                <li><a href="empresas.html">Aliados</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="blog.html">Nuestras notas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div style="display:flex;align-items:center;gap:1rem">
+                <a href="https://donativos-reforestamosmexico.org/" target="_blank" class="btn-nav-donar">Donar</a>
+                <button class="nav-hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="page-banner">
+    <div class="pbg" style="background-image:url('../img/FondoTitulo/fondo-2.JPG')"></div>
+    <div class="container">
+        <div class="pb-cnt">
+            <nav class="breadcrumb">
+                <a href="index.html">Inicio</a>
+                <span>·</span>
+                <span>Sector Gobierno</span>
+            </nav>
+            <h1>Sector Gobierno</h1>
+            <p class="pb-desc">Colaboramos con dependencias federales, estatales y municipales para fortalecer la política forestal de México.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Intro -->
+<section class="section-pad" style="background:var(--blanco)">
+    <div class="container">
+        <div class="two-col" data-aos="fade-up">
+            <div>
+                <span class="section-eyebrow">Gobierno</span>
+                <h2 class="section-title">Política forestal con evidencia y participación.</h2>
+                <p class="section-body">Reforestamos México trabaja como un interlocutor técnico de confianza con autoridades de los tres niveles de gobierno. Aportamos evidencia, propuestas y capacidades para diseñar e implementar políticas forestales más efectivas, transparentes e incluyentes.</p>
+                <p class="section-body">Nuestra independencia como organización civil nos permite articular de manera imparcial a distintos actores gubernamentales, promoviendo la coordinación interinstitucional necesaria para proteger los bosques.</p>
+                <a href="contacto.html" class="btn-arrow" style="margin-top:1rem;display:inline-flex">Contactar →</a>
+            </div>
+            <div>
+                <img src="../img/FondoTitulo/fondo-1.JPG" alt="Colaboración con gobierno" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Áreas de colaboración -->
+<section class="section-pad" style="background:var(--crema)">
+    <div class="container">
+        <div style="text-align:center;max-width:600px;margin:0 auto 3.5rem" data-aos="fade-up">
+            <span class="section-eyebrow">Áreas de colaboración</span>
+            <h2 class="section-title">¿Cómo trabajamos con el gobierno?</h2>
+        </div>
+        <div class="three-col">
+            <div class="c-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                </div>
+                <h3>Política forestal federal</h3>
+                <p>Incidimos en el diseño e implementación de programas de la SEMARNAT, CONAFOR y otras dependencias federales relacionadas con el manejo forestal, la restauración y la transparencia ambiental.</p>
+            </div>
+            <div class="c-card" data-aos="fade-up" data-aos-delay="80">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </div>
+                <h3>Gobiernos estatales</h3>
+                <p>Acompañamos a secretarías de medio ambiente estatales en el diseño de estrategias de restauración forestal, prevención de incendios y desarrollo de comunidades forestales con indicadores verificables.</p>
+            </div>
+            <div class="c-card" data-aos="fade-up" data-aos-delay="160">
+                <div class="card-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h3>Municipios y áreas naturales</h3>
+                <p>Apoyamos a gobiernos municipales en la creación y gestión de áreas verdes urbanas, programas de arborización y proyectos de pago por servicios ambientales en ejidos y comunidades forestales.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Logros de incidencia -->
+<section class="section-pad" style="background:var(--blanco)">
+    <div class="container">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start" data-aos="fade-up">
+            <div>
+                <span class="section-eyebrow">Incidencia política</span>
+                <h2 class="section-title">Resultados de nuestra incidencia</h2>
+                <p class="section-body">Más de 30 años de diálogo constructivo con el gobierno han generado cambios concretos en la política forestal mexicana.</p>
+            </div>
+            <div>
+                <div class="logro-row">
+                    <div class="logro-year">2023</div>
+                    <div class="logro-info">
+                        <h4>ITRN integrado en política federal</h4>
+                        <p>El Índice de Transparencia de los Recursos Naturales fue adoptado como herramienta de evaluación por la CONAFOR para monitorear la gestión forestal en 15 estados.</p>
+                    </div>
+                </div>
+                <div class="logro-row">
+                    <div class="logro-year">2021</div>
+                    <div class="logro-info">
+                        <h4>CDMX — Tree Cities of the World</h4>
+                        <p>Ciudad de México fue reconocida como Tree City of the World en parte gracias al programa de arborización urbana que co-diseñamos con el gobierno capitalino.</p>
+                    </div>
+                </div>
+                <div class="logro-row">
+                    <div class="logro-year">2019</div>
+                    <div class="logro-info">
+                        <h4>Estrategia Nacional de Restauración</h4>
+                        <p>Contribuimos con propuestas técnicas al diseño de la Estrategia Nacional de Restauración Forestal, que establece metas de recuperación para 8.5 millones de hectáreas.</p>
+                    </div>
+                </div>
+                <div class="logro-row">
+                    <div class="logro-year">2016</div>
+                    <div class="logro-info">
+                        <h4>Ley General de Desarrollo Forestal Sustentable</h4>
+                        <p>Participamos en los foros de consulta para la actualización de la ley forestal, incorporando disposiciones sobre manejo adaptativo, género y derechos de comunidades indígenas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="dona">
+    <div class="container">
+        <div class="dona-inner">
+            <span class="section-eyebrow" data-aos="fade-up">Sé parte del cambio</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="60">Tu apoyo hace posible<br>más bosques para México.</h2>
+            <p class="dona-desc" data-aos="fade-up" data-aos-delay="120">Con tu donativo ayudas a restaurar ecosistemas, empoderar comunidades y construir el futuro que México necesita.</p>
+            <a href="https://donativos-reforestamosmexico.org/" target="_blank" class="btn-dona" data-aos="fade-up" data-aos-delay="180">
+                Donar ahora
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="../img/Logo-Iconos/LOGO REFORESTAMOS FONDO TRANSPARENTE.png" alt="Reforestamos México">
+                <p>Aseguramos más y mejores bosques para impulsar el desarrollo sostenible de México.</p>
+                <div class="footer-rrss">
+                    <a href="https://www.facebook.com/ReforestamosMexico/" target="_blank" title="Facebook"><svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/></svg></a>
+                    <a href="https://twitter.com/ReforestamosMx" target="_blank" title="Twitter"><svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16"><path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/></svg></a>
+                    <a href="https://www.linkedin.com/company/reforestamos-mexico/" target="_blank" title="LinkedIn"><svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-col"><h4>Nosotros</h4><ul><li><a href="sobre-nosotros.html">Misión y visión</a></li><li><a href="informes-anuales.html">Informes anuales</a></li><li><a href="documentos.html">Documentos</a></li></ul></div>
+            <div class="footer-col"><h4>Programas</h4><ul><li><a href="que-hacemos.html">Manejo de paisajes</a></li><li><a href="que-hacemos.html">Incidencia política</a></li><li><a href="incendios-forestales.html">Incendios forestales</a></li></ul></div>
+            <div class="footer-col"><h4>Contacto</h4><ul><li><a href="tel:+525555148670">+52 (55) 5514 8670</a></li><li><a href="mailto:contacto@reforestamos.org">contacto@reforestamos.org</a></li><li><a href="contacto.html">Formulario</a></li></ul></div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Reforestamos México A.C. Todos los derechos reservados.</p>
+            <div class="footer-bottom-links"><a href="#">Aviso de privacidad</a><a href="contacto.html">Contacto</a></div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 750, once: true, offset: 70, easing: 'ease-out-cubic' });
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        navbar.classList.toggle('scrolled', window.scrollY > 70);
+    }, { passive: true });
+</script>
+</body>
+</html>

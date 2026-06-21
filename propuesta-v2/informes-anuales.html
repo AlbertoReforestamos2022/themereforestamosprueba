@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informes Anuales | Reforestamos México</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        .page-banner{min-height:50vh;position:relative;display:flex;align-items:flex-end;background:#1B3A2D;overflow:hidden}
+        .pbg{position:absolute;inset:0;background-size:cover;background-position:center}
+        .pbg::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(15,36,24,.92) 0%,rgba(15,36,24,.4) 100%)}
+        .pb-cnt{position:relative;z-index:1;padding:8rem 0 4rem}
+        .breadcrumb{display:flex;gap:.5rem;align-items:center;margin-bottom:1.25rem;font-size:.72rem;color:rgba(255,255,255,.4);letter-spacing:.08em;text-transform:uppercase}
+        .breadcrumb a{color:rgba(255,255,255,.4);transition:color .3s}
+        .breadcrumb a:hover{color:rgba(255,255,255,.8)}
+        .page-banner h1{font-family:var(--font-serif);font-size:clamp(2.8rem,6vw,4.5rem);font-weight:600;color:#fff;line-height:1.1;letter-spacing:-.02em;max-width:700px}
+        .pb-desc{font-size:1rem;color:rgba(255,255,255,.65);max-width:520px;line-height:1.75;margin-top:1.25rem}
+        .inf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+        .inf-card{border:1px solid var(--gris-claro);overflow:hidden;transition:.3s}
+        .inf-card:hover{border-color:var(--verde-claro);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.08)}
+        .inf-cover{aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+        .inf-cover-bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:brightness(.4)}
+        .inf-year{font-family:var(--font-serif);font-size:5rem;font-weight:700;color:rgba(255,255,255,.9);line-height:1;position:relative;z-index:1;text-shadow:0 2px 20px rgba(0,0,0,.3)}
+        .inf-body{padding:1.5rem}
+        .inf-body h3{font-family:var(--font-serif);font-size:.95rem;font-weight:600;color:var(--negro);margin-bottom:.25rem}
+        .inf-body small{font-size:.75rem;color:var(--gris);display:block;margin-bottom:1rem}
+        .doc-btn{display:inline-flex;align-items:center;gap:.4rem;font-size:.8rem;font-weight:600;color:var(--verde-medio);border:1px solid var(--verde-medio);padding:.4rem 1rem;border-radius:100px;transition:.3s;white-space:nowrap}
+        .doc-btn:hover{background:var(--verde-medio);color:#fff}
+        @media(max-width:1024px){.inf-grid{grid-template-columns:1fr 1fr}}
+        @media(max-width:600px){.inf-grid{grid-template-columns:1fr}}
+    </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <div class="nav-inner">
+            <a class="nav-logo" href="index.html">
+                <img src="../img/Logo-Iconos/LOGO REFORESTAMOS FONDO TRANSPARENTE.png" alt="Reforestamos México">
+            </a>
+            <ul class="nav-links">
+                <li><a href="sobre-nosotros.html">Nosotros</a></li>
+                <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+                <li><a href="empresas.html">Aliados</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="blog.html">Nuestras notas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div style="display:flex;align-items:center;gap:1rem">
+                <a href="https://donativos-reforestamosmexico.org/" target="_blank" class="btn-nav-donar">Donar</a>
+                <button class="nav-hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="page-banner">
+    <div class="pbg" style="background-image:url('../img/FondoTitulo/fondo-2.JPG')"></div>
+    <div class="container">
+        <div class="pb-cnt">
+            <nav class="breadcrumb">
+                <a href="index.html">Inicio</a>
+                <span>·</span>
+                <span>Informes anuales</span>
+            </nav>
+            <h1>Informes Anuales</h1>
+            <p class="pb-desc">Transparencia y rendición de cuentas. Conoce el impacto de nuestro trabajo año a año.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Intro de transparencia -->
+<section class="section-pad" style="background:var(--blanco)">
+    <div class="container">
+        <div style="max-width:700px;margin:0 auto 4rem;text-align:center" data-aos="fade-up">
+            <span class="section-eyebrow">Transparencia</span>
+            <h2 class="section-title">Nuestras cuentas, abiertas al público.</h2>
+            <p class="section-body">Creemos en la transparencia como condición para la confianza. Cada año publicamos un informe detallado de nuestros proyectos, resultados, aliados, fuentes de financiamiento y estados financieros auditados.</p>
+        </div>
+
+        <div class="inf-grid">
+            <div class="inf-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="inf-cover">
+                    <div class="inf-cover-bg" style="background-image:url('../img/FondoTitulo/fondo-1.JPG')"></div>
+                    <div class="inf-year">2023</div>
+                </div>
+                <div class="inf-body">
+                    <h3>Informe Anual 2023</h3>
+                    <small>Publicado en abril 2024 · PDF, 96 pp.</small>
+                    <a href="#" class="doc-btn">Descargar <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+                </div>
+            </div>
+            <div class="inf-card" data-aos="fade-up" data-aos-delay="80">
+                <div class="inf-cover">
+                    <div class="inf-cover-bg" style="background-image:url('../img/FondoTitulo/fondo-2.JPG')"></div>
+                    <div class="inf-year">2022</div>
+                </div>
+                <div class="inf-body">
+                    <h3>Informe Anual 2022</h3>
+                    <small>Publicado en marzo 2023 · PDF, 88 pp.</small>
+                    <a href="#" class="doc-btn">Descargar <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+                </div>
+            </div>
+            <div class="inf-card" data-aos="fade-up" data-aos-delay="160">
+                <div class="inf-cover">
+                    <div class="inf-cover-bg" style="background-image:url('../img/FondoTitulo/fondo-3.jpg')"></div>
+                    <div class="inf-year">2021</div>
+                </div>
+                <div class="inf-body">
+                    <h3>Informe Anual 2021</h3>
+                    <small>Publicado en abril 2022 · PDF, 84 pp.</small>
+                    <a href="#" class="doc-btn">Descargar <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+                </div>
+            </div>
+            <div class="inf-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="inf-cover">
+                    <div class="inf-cover-bg" style="background-image:url('../img/FondoTitulo/1.JPG')"></div>
+                    <div class="inf-year">2020</div>
+                </div>
+                <div class="inf-body">
+                    <h3>Informe Anual 2020</h3>
+                    <small>Publicado en mayo 2021 · PDF, 80 pp.</small>
+                    <a href="#" class="doc-btn">Descargar <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+                </div>
+            </div>
+            <div class="inf-card" data-aos="fade-up" data-aos-delay="80">
+                <div class="inf-cover">
+                    <div class="inf-cover-bg" style="background-image:url('../img/FondoTitulo/fondo-1.JPG');background-position:30% center"></div>
+                    <div class="inf-year">2019</div>
+                </div>
+                <div class="inf-body">
+                    <h3>Informe Anual 2019</h3>
+                    <small>Publicado en abril 2020 · PDF, 76 pp.</small>
+                    <a href="#" class="doc-btn">Descargar <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+                </div>
+            </div>
+            <div class="inf-card" data-aos="fade-up" data-aos-delay="160">
+                <div class="inf-cover">
+                    <div class="inf-cover-bg" style="background-image:url('../img/FondoTitulo/fondo-2.JPG');background-position:70% center"></div>
+                    <div class="inf-year">2018</div>
+                </div>
+                <div class="inf-body">
+                    <h3>Informe Anual 2018</h3>
+                    <small>Publicado en mayo 2019 · PDF, 72 pp.</small>
+                    <a href="#" class="doc-btn">Descargar <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top:4rem;padding:2.5rem;background:var(--crema);text-align:center" data-aos="fade-up">
+            <p style="font-size:.875rem;color:var(--gris);max-width:600px;margin:0 auto">
+                Para informes anteriores a 2018, escríbenos a
+                <a href="mailto:contacto@reforestamos.org" style="color:var(--verde-medio)">contacto@reforestamos.org</a>.
+                Todos nuestros estados financieros han sido auditados por firmas independientes certificadas.
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="../img/Logo-Iconos/LOGO REFORESTAMOS FONDO TRANSPARENTE.png" alt="Reforestamos México">
+                <p>Aseguramos más y mejores bosques para impulsar el desarrollo sostenible de México.</p>
+                <div class="footer-rrss">
+                    <a href="https://www.facebook.com/ReforestamosMexico/" target="_blank" title="Facebook"><svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/></svg></a>
+                    <a href="https://twitter.com/ReforestamosMx" target="_blank" title="Twitter"><svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16"><path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/></svg></a>
+                    <a href="https://www.linkedin.com/company/reforestamos-mexico/" target="_blank" title="LinkedIn"><svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-col"><h4>Nosotros</h4><ul><li><a href="sobre-nosotros.html">Misión y visión</a></li><li><a href="informes-anuales.html">Informes anuales</a></li><li><a href="documentos.html">Documentos</a></li></ul></div>
+            <div class="footer-col"><h4>Programas</h4><ul><li><a href="que-hacemos.html">Manejo de paisajes</a></li><li><a href="que-hacemos.html">Incidencia política</a></li><li><a href="incendios-forestales.html">Incendios forestales</a></li></ul></div>
+            <div class="footer-col"><h4>Contacto</h4><ul><li><a href="tel:+525555148670">+52 (55) 5514 8670</a></li><li><a href="mailto:contacto@reforestamos.org">contacto@reforestamos.org</a></li><li><a href="contacto.html">Formulario</a></li></ul></div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Reforestamos México A.C. Todos los derechos reservados.</p>
+            <div class="footer-bottom-links"><a href="#">Aviso de privacidad</a><a href="contacto.html">Contacto</a></div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 750, once: true, offset: 70, easing: 'ease-out-cubic' });
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        navbar.classList.toggle('scrolled', window.scrollY > 70);
+    }, { passive: true });
+</script>
+</body>
+</html>

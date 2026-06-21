@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos | Reforestamos México</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        .page-banner{min-height:50vh;position:relative;display:flex;align-items:flex-end;background:#1B3A2D;overflow:hidden}
+        .pbg{position:absolute;inset:0;background-size:cover;background-position:center}
+        .pbg::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(15,36,24,.92) 0%,rgba(15,36,24,.4) 100%)}
+        .pb-cnt{position:relative;z-index:1;padding:8rem 0 4rem}
+        .breadcrumb{display:flex;gap:.5rem;align-items:center;margin-bottom:1.25rem;font-size:.72rem;color:rgba(255,255,255,.4);letter-spacing:.08em;text-transform:uppercase}
+        .breadcrumb a{color:rgba(255,255,255,.4);transition:color .3s}
+        .breadcrumb a:hover{color:rgba(255,255,255,.8)}
+        .page-banner h1{font-family:var(--font-serif);font-size:clamp(2.8rem,6vw,4.5rem);font-weight:600;color:#fff;line-height:1.1;letter-spacing:-.02em;max-width:700px}
+        .pb-desc{font-size:1rem;color:rgba(255,255,255,.65);max-width:520px;line-height:1.75;margin-top:1.25rem}
+        .ev-row{display:grid;grid-template-columns:80px 1fr;gap:1.5rem;padding:2rem 0;border-bottom:1px solid var(--gris-claro);align-items:start;transition:.3s}
+        .ev-row:hover{background:var(--crema);padding-left:1rem;padding-right:1rem;margin:0 -1rem}
+        .ev-fecha{text-align:center;background:var(--crema);padding:.75rem .5rem}
+        .ev-row:hover .ev-fecha{background:var(--gris-claro)}
+        .ev-dia{font-family:var(--font-serif);font-size:2rem;font-weight:700;color:var(--verde-medio);line-height:1}
+        .ev-mes{font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gris);margin-top:.15rem}
+        .ev-info h3{font-family:var(--font-serif);font-size:1.1rem;font-weight:600;color:var(--negro);margin-bottom:.4rem}
+        .ev-info p{font-size:.875rem;color:var(--gris);line-height:1.65;margin-bottom:.6rem}
+        .ev-tags{display:flex;gap:.5rem;flex-wrap:wrap}
+        .ev-tag{font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--verde-medio);border:1px solid var(--verde-medio);padding:.2rem .65rem;border-radius:100px}
+        .ev-meta{display:flex;gap:1.5rem;font-size:.78rem;color:var(--gris);margin-bottom:.5rem}
+        .ev-meta span{display:flex;align-items:center;gap:.3rem}
+        .events-layout{display:grid;grid-template-columns:1fr 280px;gap:4rem;align-items:start}
+        .ev-filter{position:sticky;top:100px}
+        .ev-filter h4{font-size:.68rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--negro);margin-bottom:1rem;padding-bottom:.75rem;border-bottom:1px solid var(--gris-claro)}
+        .ev-filter-item{display:flex;align-items:center;gap:.5rem;padding:.4rem 0;font-size:.875rem;color:var(--gris);cursor:pointer;transition:color .3s}
+        .ev-filter-item:hover{color:var(--verde-medio)}
+        @media(max-width:1024px){.events-layout{grid-template-columns:1fr}}
+        @media(max-width:600px){.ev-row{grid-template-columns:60px 1fr}}
+    </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <div class="nav-inner">
+            <a class="nav-logo" href="index.html">
+                <img src="../img/Logo-Iconos/LOGO REFORESTAMOS FONDO TRANSPARENTE.png" alt="Reforestamos México">
+            </a>
+            <ul class="nav-links">
+                <li><a href="sobre-nosotros.html">Nosotros</a></li>
+                <li><a href="que-hacemos.html">¿Qué hacemos?</a></li>
+                <li><a href="empresas.html">Aliados</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="blog.html">Nuestras notas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div style="display:flex;align-items:center;gap:1rem">
+                <a href="https://donativos-reforestamosmexico.org/" target="_blank" class="btn-nav-donar">Donar</a>
+                <button class="nav-hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="page-banner">
+    <div class="pbg" style="background-image:url('../img/FondoTitulo/fondo-3.jpg')"></div>
+    <div class="container">
+        <div class="pb-cnt">
+            <nav class="breadcrumb">
+                <a href="index.html">Inicio</a>
+                <span>·</span>
+                <span>Eventos</span>
+            </nav>
+            <h1>Eventos</h1>
+            <p class="pb-desc">Foros, talleres, webinarios y actividades para el sector forestal de México y América Latina.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section-pad" style="background:var(--blanco)">
+    <div class="container">
+        <div class="events-layout">
+            <div>
+                <span class="section-eyebrow">Próximos eventos</span>
+                <h2 class="section-title" style="margin-bottom:2.5rem">Agenda 2024</h2>
+
+                <div class="ev-row" data-aos="fade-up">
+                    <div class="ev-fecha">
+                        <div class="ev-dia">22</div>
+                        <div class="ev-mes">Ene</div>
+                    </div>
+                    <div class="ev-info">
+                        <div class="ev-meta">
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg> 9:00–17:00</span>
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Ciudad de México</span>
+                        </div>
+                        <h3>Foro Nacional de Restauración Forestal 2024</h3>
+                        <p>Plataforma de intercambio entre investigadores, gestores del territorio y tomadores de decisión sobre las mejores prácticas para la restauración de ecosistemas forestales degradados.</p>
+                        <div class="ev-tags">
+                            <span class="ev-tag">Restauración</span>
+                            <span class="ev-tag">Investigación</span>
+                            <span class="ev-tag">Presencial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ev-row" data-aos="fade-up">
+                    <div class="ev-fecha">
+                        <div class="ev-dia">7</div>
+                        <div class="ev-mes">Feb</div>
+                    </div>
+                    <div class="ev-info">
+                        <div class="ev-meta">
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg> 10:00–13:00</span>
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> En línea</span>
+                        </div>
+                        <h3>Webinario: ITRN 2024 — Presentación de resultados</h3>
+                        <p>Presentación oficial de los resultados del Índice de Transparencia de los Recursos Naturales 2024, con análisis por estado y recomendaciones de política pública.</p>
+                        <div class="ev-tags">
+                            <span class="ev-tag">Transparencia</span>
+                            <span class="ev-tag">ITRN</span>
+                            <span class="ev-tag">Gratuito</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ev-row" data-aos="fade-up">
+                    <div class="ev-fecha">
+                        <div class="ev-dia">15</div>
+                        <div class="ev-mes">Mar</div>
+                    </div>
+                    <div class="ev-info">
+                        <div class="ev-meta">
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg> 8:00–18:00</span>
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Morelia, Michoacán</span>
+                        </div>
+                        <h3>Taller MAMB — Cuenca del Eje Neovolcánico</h3>
+                        <p>Taller técnico de formación en Manejo Adaptativo de Manantiales y Bosques para técnicos comunitarios, ejidatarios y personal de instancias estatales de la zona neovolcánica.</p>
+                        <div class="ev-tags">
+                            <span class="ev-tag">MAMB</span>
+                            <span class="ev-tag">Técnico</span>
+                            <span class="ev-tag">Presencial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ev-row" data-aos="fade-up">
+                    <div class="ev-fecha">
+                        <div class="ev-dia">5</div>
+                        <div class="ev-mes">Abr</div>
+                    </div>
+                    <div class="ev-info">
+                        <div class="ev-meta">
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg> Todo el día</span>
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Bosque de Tlalpan, CDMX</span>
+                        </div>
+                        <h3>Jornada de Plantación — Día del Árbol 2024</h3>
+                        <p>Actividad ciudadana masiva de plantación y sensibilización en el Bosque de Tlalpan. Espacio abierto para familias, empresas y ciudadanos que quieran sumarse a la restauración.</p>
+                        <div class="ev-tags">
+                            <span class="ev-tag">Ciudadanos</span>
+                            <span class="ev-tag">Familiar</span>
+                            <span class="ev-tag">Gratuito</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ev-row" data-aos="fade-up">
+                    <div class="ev-fecha">
+                        <div class="ev-dia">20</div>
+                        <div class="ev-mes">May</div>
+                    </div>
+                    <div class="ev-info">
+                        <div class="ev-meta">
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg> 9:00–13:00</span>
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> En línea</span>
+                        </div>
+                        <h3>Lanzamiento AMEBIN 2024 — Nuevas empresas miembro</h3>
+                        <p>Ceremonia de incorporación de nuevas empresas a la Alianza Mexicana de Empresas por la Biodiversidad, con presentación de sus compromisos Nature-Positive para 2030.</p>
+                        <div class="ev-tags">
+                            <span class="ev-tag">AMEBIN</span>
+                            <span class="ev-tag">Empresas</span>
+                            <span class="ev-tag">En línea</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ev-row" data-aos="fade-up">
+                    <div class="ev-fecha">
+                        <div class="ev-dia">12</div>
+                        <div class="ev-mes">Jun</div>
+                    </div>
+                    <div class="ev-info">
+                        <div class="ev-meta">
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg> 2 días</span>
+                            <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Guadalajara, Jalisco</span>
+                        </div>
+                        <h3>Encuentro Nacional de Jóvenes Emprendedores Forestales</h3>
+                        <p>Espacio de intercambio y formación para jóvenes del programa JEF de todo el país. Concurso de proyectos, mentoría empresarial y feria de productos forestales.</p>
+                        <div class="ev-tags">
+                            <span class="ev-tag">Juventud</span>
+                            <span class="ev-tag">JEF</span>
+                            <span class="ev-tag">Emprendimiento</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar / filtros -->
+            <div class="ev-filter" data-aos="fade-left">
+                <div style="margin-bottom:2rem">
+                    <div class="ev-filter" style="position:static">
+                        <h4>Tipo de evento</h4>
+                        <div class="ev-filter-item"><span style="width:8px;height:8px;background:var(--verde-medio);border-radius:50%;display:inline-block"></span> Todos</div>
+                        <div class="ev-filter-item"><span style="width:8px;height:8px;background:var(--verde-claro);border-radius:50%;display:inline-block"></span> Foros</div>
+                        <div class="ev-filter-item"><span style="width:8px;height:8px;background:var(--tierra);border-radius:50%;display:inline-block"></span> Talleres</div>
+                        <div class="ev-filter-item"><span style="width:8px;height:8px;background:var(--gris);border-radius:50%;display:inline-block"></span> Webinarios</div>
+                        <div class="ev-filter-item"><span style="width:8px;height:8px;background:var(--negro);border-radius:50%;display:inline-block"></span> Jornadas</div>
+                    </div>
+                </div>
+                <div style="margin-bottom:2rem">
+                    <h4>Modalidad</h4>
+                    <div class="ev-filter-item">Presencial</div>
+                    <div class="ev-filter-item">En línea</div>
+                    <div class="ev-filter-item">Híbrido</div>
+                </div>
+                <div>
+                    <h4>¿No quieres perderte ningún evento?</h4>
+                    <p style="font-size:.875rem;color:var(--gris);line-height:1.65;margin-bottom:1.25rem">Suscríbete a nuestro boletín y recibe la agenda forestal directamente en tu correo.</p>
+                    <a href="contacto.html" class="btn-dona" style="font-size:.85rem;padding:.75rem 1.5rem">Suscribirme</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="../img/Logo-Iconos/LOGO REFORESTAMOS FONDO TRANSPARENTE.png" alt="Reforestamos México">
+                <p>Aseguramos más y mejores bosques para impulsar el desarrollo sostenible de México.</p>
+                <div class="footer-rrss">
+                    <a href="https://www.facebook.com/ReforestamosMexico/" target="_blank" title="Facebook"><svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/></svg></a>
+                    <a href="https://twitter.com/ReforestamosMx" target="_blank" title="Twitter"><svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16"><path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/></svg></a>
+                    <a href="https://www.linkedin.com/company/reforestamos-mexico/" target="_blank" title="LinkedIn"><svg width="13" height="13" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-col"><h4>Nosotros</h4><ul><li><a href="sobre-nosotros.html">Misión y visión</a></li><li><a href="informes-anuales.html">Informes anuales</a></li><li><a href="documentos.html">Documentos</a></li></ul></div>
+            <div class="footer-col"><h4>Programas</h4><ul><li><a href="que-hacemos.html">Manejo de paisajes</a></li><li><a href="que-hacemos.html">Incidencia política</a></li><li><a href="incendios-forestales.html">Incendios forestales</a></li></ul></div>
+            <div class="footer-col"><h4>Contacto</h4><ul><li><a href="tel:+525555148670">+52 (55) 5514 8670</a></li><li><a href="mailto:contacto@reforestamos.org">contacto@reforestamos.org</a></li><li><a href="contacto.html">Formulario</a></li></ul></div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Reforestamos México A.C. Todos los derechos reservados.</p>
+            <div class="footer-bottom-links"><a href="#">Aviso de privacidad</a><a href="contacto.html">Contacto</a></div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 750, once: true, offset: 70, easing: 'ease-out-cubic' });
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        navbar.classList.toggle('scrolled', window.scrollY > 70);
+    }, { passive: true });
+</script>
+</body>
+</html>
